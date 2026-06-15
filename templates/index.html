@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Question Bank Generator</title>
+
+    <link
+        rel="stylesheet"
+        href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Question Bank Generator</h1>
+
+    <p class="subtitle">
+        Generate and manage technical assessment questions
+    </p>
+
+    <div class="stats">
+
+        <div class="card">
+            <h2>{{ total }}</h2>
+            <p>Total</p>
+        </div>
+
+        <div class="card">
+            <h2>{{ easy }}</h2>
+            <p>Easy</p>
+        </div>
+
+        <div class="card">
+            <h2>{{ medium }}</h2>
+            <p>Medium</p>
+        </div>
+
+        <div class="card">
+            <h2>{{ hard }}</h2>
+            <p>Hard</p>
+        </div>
+
+    </div>
+
+    <div class="form-card">
+
+        <form action="/add" method="POST">
+
+            <input
+                type="text"
+                name="question"
+                placeholder="Enter Question"
+                required>
+
+            <select name="difficulty">
+
+                <option value="Easy">
+                    Easy
+                </option>
+
+                <option value="Medium">
+                    Medium
+                </option>
+
+                <option value="Hard">
+                    Hard
+                </option>
+
+            </select>
+
+            <select name="domain">
+
+                <option value="Web Development">
+                    Web Development
+                </option>
+
+                <option value="Python">
+                    Python
+                </option>
+
+                <option value="Java">
+                    Java
+                </option>
+
+                <option value="Data Science">
+                    Data Science
+                </option>
+
+                <option value="Cybersecurity">
+                    Cybersecurity
+                </option>
+
+            </select>
+
+            <button type="submit">
+                Add Question
+            </button>
+
+        </form>
+
+    </div>
+
+    <div class="table-card">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search Questions">
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>ID</th>
+
+                    <th>Question</th>
+
+                    <th>Difficulty</th>
+
+                    <th>Domain</th>
+
+                    <th>Action</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="questionTable">
+
+                {% for q in questions %}
+
+                <tr>
+
+                    <td>{{ q[0] }}</td>
+
+                    <td>{{ q[1] }}</td>
+
+                    <td>{{ q[2] }}</td>
+
+                    <td>{{ q[3] }}</td>
+
+                    <td>
+
+                        <a href="/delete/{{ q[0] }}">
+                            Delete
+                        </a>
+
+                    </td>
+
+                </tr>
+
+                {% endfor %}
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='scripts.js') }}"></script>
+
+</body>
+
+</html>

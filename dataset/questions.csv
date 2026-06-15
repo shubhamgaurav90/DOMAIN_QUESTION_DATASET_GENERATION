@@ -1,0 +1,51 @@
+question,difficulty
+"What is HTML?",Easy
+"What is CSS?",Easy
+"What is JavaScript?",Easy
+"What is the purpose of the <title> tag?",Easy
+"What is a hyperlink in HTML?",Easy
+"What is the function of the <img> tag?",Easy
+"What is a web browser?",Easy
+"What is responsive web design?",Easy
+"What is a CSS class selector?",Easy
+"What is an ID selector in CSS?",Easy
+"What is the purpose of a form element?",Easy
+"What is the difference between ordered and unordered lists?",Easy
+"What is the DOM?",Easy
+"What is Bootstrap?",Easy
+"What is the purpose of media queries?",Easy
+"What is the difference between == and === in JavaScript?",Medium
+"What is event bubbling?",Medium
+"What is event delegation?",Medium
+"What is AJAX?",Medium
+"What is JSON?",Medium
+"What is localStorage?",Medium
+"What is sessionStorage?",Medium
+"What is the difference between GET and POST requests?",Medium
+"What is a REST API?",Medium
+"What is the CSS Box Model?",Medium
+"What is asynchronous programming in JavaScript?",Medium
+"What is the fetch() API used for?",Medium
+"What is CORS?",Medium
+"What is semantic HTML?",Medium
+"What is the difference between let, const, and var?",Medium
+"What is a JavaScript closure?",Hard
+"What are Promises in JavaScript?",Hard
+"What is async/await in JavaScript?",Hard
+"What is the Virtual DOM?",Hard
+"What is server-side rendering (SSR)?",Hard
+"What is client-side rendering (CSR)?",Hard
+"What is hydration in frontend frameworks?",Hard
+"What is lazy loading?",Hard
+"What are service workers?",Hard
+"What is a Progressive Web App (PWA)?",Hard
+"What is Cross-Site Scripting (XSS)?",Hard
+"What is Cross-Site Request Forgery (CSRF)?",Hard
+"What is authentication?",Hard
+"What is authorization?",Hard
+"What is a reverse proxy?",Hard
+"What is a Content Delivery Network (CDN)?",Hard
+"What is microfrontend architecture?",Hard
+"What is containerization in web deployment?",Hard
+"What is code splitting?",Hard
+"What are design patterns commonly used in web development?",Hard
